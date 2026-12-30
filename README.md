@@ -1,19 +1,15 @@
-# BioLink | Genomic Visualizer
-> A Vitarn-HQ Project Factory Production
+# BioLink — Vitharn Labs prototype
 
-![Biotech Dashboard](https://img.shields.io/badge/UI-Bio_Lab_Pro-cyan)
-![Bioinformatics](https://img.shields.io/badge/Tech-DNA_Visualizer-blue)
-![Project Type](https://img.shields.io/badge/Category-Biotech-green)
+> Genomic UI sample. This is not a production service.
 
-## 🌟 Introduction
-BioLink is a cutting-edge genomic visualization platform. It transforms complex DNA sequences into interactive digital representations, empowering researchers to master genetic data through intuitive visual analysis.
+## Run the isolated UI
 
-## 📁 Project Structure
-- `code/`: Interactive DNA helix visualizer and analysis dashboard (React).
-- `docs/`: Technical specifications and genomic research reports.
+```sh
+cd code
+npm install --ignore-scripts
+npm run dev -- --host 127.0.0.1
+# Build
+npm run build
+```
 
-## 🚀 Quick Start
-1. Start the visualizer: `cd code && npm run dev`
-
----
-© 2026 Vitarn-HQ. All rights reserved.
+See [audit findings](docs/Labs-Audit.md) for actual implemented capabilities, limits and test evidence. Original design intent remains under docs/Abstract.md. Backend examples, where present, are not required for the browser prototype and are not authorized for production use.
